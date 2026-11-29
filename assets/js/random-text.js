@@ -15,7 +15,7 @@ document.addEventListener("DOMContentLoaded", function() {
     "Someone was stuck in Tarana on a fateful day.",
     "DUE TO COMMNUICATIONS FAILURES ACROSS THE NETWORK, THE PAGE WENT AWAY. LOOK FOR ALTERNATIVE MODES OF FINDING INFORMATION.",
     "Buses are replacing this page.",
-    "New Steland bombed the page away.",
+    "Oops, we dropped it somewhere.",
     "Jadent seized this page.",
     "You have stumbled across the page of nothingness",
     "An absolute clownshow, admittedly",
