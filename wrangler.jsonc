@@ -3,9 +3,9 @@
   "name": "jasper-blue",
   "compatibility_date": "2026-11-28",
   "assets": {
-    "directory": "."
-    "not_found_handling": "404-page",
-  },
+  "directory": ".",
+  "not_found_handling": "404-page"
+},
   "routes": [
     { "pattern": "jasper.blue", "custom_domain": true }
   ]
