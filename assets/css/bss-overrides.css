@@ -610,6 +610,12 @@ a {
 }
 
 @media (min-width:992px) {
+  .ms-lg-4 {
+    margin-left: 1.5rem!important;
+  }
+}
+
+@media (min-width:992px) {
   .ms-lg-5 {
     margin-left: 3rem!important;
   }
