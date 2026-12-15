@@ -79,10 +79,15 @@ document.addEventListener("DOMContentLoaded", function() {
     "Screw you.",
     "Fuck you.",
     "It had to go to the washroom. Oh wait, there isn't a Gender Inclusive One? FUCK.",
-    "Hey [deadname]. Why did you shave your eyebrows? Take a hike bitch.",
+    "Hey [deadname]. Why did you shave your eyebrows? How about you take a hike bitch.",
     "",
     "It checked the back. It was out of stock.",
     "A coach is parked in the middle of the road.",
+    "This page may have been deprecated by a very sleepy critter.",
+    "It fell down behind the server racks.",
+    "Zero headpats found.",
+    "",
+    "It says hi btw.",
     "blep :b"
   ];
 
